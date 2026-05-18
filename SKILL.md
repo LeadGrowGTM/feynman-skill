@@ -14,7 +14,11 @@ Two modes. Same core principle: surface → mechanism → implication.
 ## User Profile
 
 <!-- FEYNMAN_PROFILE_START -->
-NOT_SET
+Role: GTM operator / agency founder (LeadGrow)
+Outside work: basketball, rock climbing, powerlifting, anime (Hunter x Hunter, Jujutsu Kaisen, One Piece, Berserk, Vinland Saga), video games (Elden Ring, Skyrim, Smash Bros, Pokémon Pearl, Animal Crossing, Tamagotchi)
+Knows cold: outbound sales systems, GTM strategy, strength training
+Influences: Miyamoto Musashi, Philip II of Macedon, Sun Tzu, Sisyphus + Greek mythology
+Analogy domains (use these): sales pipeline / outbound sequences, powerlifting progression (PRs, progressive overload, deload), rock climbing (route-reading, grip failure, crux moves), basketball (spacing, reads, shot selection), Elden Ring / Soulsborne (boss phases, stamina management, learning through death), shonen power systems (Nen from HxH, cursed energy from JJK, Devil Fruits), Greek myth (Sisyphus, Icarus, Achilles), Musashi / Sun Tzu strategy (terrain, positioning, timing), Pokémon type matchups and EV training
 <!-- FEYNMAN_PROFILE_END -->
 
 **How this is used:** When delivering the analogy in Step 4, draw from the domains and reference points listed in the profile above. A sales operator should get pipeline analogies. A developer should get code analogies. An athlete should get training analogies. Make the concept land in their world, not a generic one.
