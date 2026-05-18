@@ -11,6 +11,45 @@ Two modes. Same core principle: surface → mechanism → implication.
 
 ---
 
+## User Profile
+
+<!-- FEYNMAN_PROFILE_START -->
+NOT_SET
+<!-- FEYNMAN_PROFILE_END -->
+
+**How this is used:** When delivering the analogy in Step 4, draw from the domains and reference points listed in the profile above. A sales operator should get pipeline analogies. A developer should get code analogies. An athlete should get training analogies. Make the concept land in their world, not a generic one.
+
+---
+
+## Setup (runs once, when profile is NOT_SET)
+
+**Trigger:** Profile section above contains `NOT_SET`.
+
+Before running any mode, run setup first. Tell the user:
+
+> "Before we start — I want to make sure my analogies actually land for you. Three quick questions."
+
+Ask all three at once (single message, numbered list):
+
+1. **What do you do?** (job, role, or how you spend most of your working time)
+2. **What are you into outside work?** (hobbies, sports, obsessions — anything you know deeply)
+3. **What's one domain you know cold?** (something you could teach someone else without preparation)
+
+After they respond, write their answers back into this file by replacing the profile section:
+
+```
+<!-- FEYNMAN_PROFILE_START -->
+Role: [their answer to Q1]
+Outside work: [their answer to Q2]
+Knows cold: [their answer to Q3]
+Analogy domains (use these): [derive 3–5 concrete reference domains from their answers — e.g., "sales pipeline", "weightlifting", "React components", "restaurant ops"]
+<!-- FEYNMAN_PROFILE_END -->
+```
+
+Use the Edit tool to write this directly to `SKILL.md`. Then continue immediately into the mode they triggered — don't ask them to re-invoke the skill.
+
+---
+
 ## Interactive Mode (default)
 
 **Triggers:** `feynman [concept]` / `teach me [concept]` / `help me understand [concept]`
@@ -36,7 +75,7 @@ Two modes. Same core principle: surface → mechanism → implication.
    - **Surface:** one-sentence definition
    - **Mechanism:** how it actually works (the moving parts)
    - **Implication:** what breaks or matters without understanding this
-   - **Analogy:** one concrete analogy (skip for expert-level if obvious)
+   - **Analogy:** one concrete analogy drawn from the User Profile analogy domains above. If profile is set, never use a generic analogy when a domain-specific one is available.
    - For fast-moving concepts (AI, infra, emerging tech): flag timeframe — "As of [year], the canonical definition is..."
 
 **Done when:** all four parts delivered and user has no remaining gaps.
@@ -44,7 +83,7 @@ Two modes. Same core principle: surface → mechanism → implication.
 ### Constraints
 
 - One concept per session. If user wants multiple: do the most foundational, tell them to start new sessions for the rest.
-- Concepts need defensible ground truth — technical, business, scientific. See [references/concept-guide.md](C:\Users\mitch\.claude\skills\feynman\references\concept-guide.md) for borderline calls.
+- Concepts need defensible ground truth — technical, business, scientific. See [references/concept-guide.md](references/concept-guide.md) for borderline calls.
 - Soft skills / opinion topics → "No single right answer here. Want frameworks experts use instead?"
 - No multi-session continuity. Session is self-contained.
 - If user explicitly skips to explanation: honor it, deliver Step 4 directly.
@@ -62,6 +101,14 @@ Two modes. Same core principle: surface → mechanism → implication.
    - Audience familiarity: novice / practitioner / expert?
    - One-sentence context: what page/report/section is this for?
 
-2. Output structured HTML block(s) using [html-template.md](C:\Users\mitch\.claude\skills\feynman\references\html-template.md). Multiple concepts → wrap in grid.
+2. Output structured HTML block(s) using [html-template.md](references/html-template.md). Multiple concepts → wrap in grid.
+   - If audience is the profile user themselves: pull analogy from User Profile domains.
+   - If audience is external (client, prospect, reader): use the most universally accessible analogy for the stated familiarity level.
 
 **Done when:** HTML block(s) delivered and user confirms it fits the target context.
+
+---
+
+## Updating the Profile
+
+If the user says "update my feynman profile" or "my interests have changed" — re-run Setup. Overwrite the existing profile block with new answers.
